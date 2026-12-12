@@ -1,0 +1,14 @@
+{
+    "shared_mlp": {
+        "loss": 0.6888546774291993,
+        "accuracy": 0.5368266666666667,
+        "balanced_accuracy": 0.535496149032016,
+        "roc_auc": 0.5512646523475146
+    },
+    "device_conditioned_mlp": {
+        "loss": 0.4458628696219126,
+        "accuracy": 0.7840533333333334,
+        "balanced_accuracy": 0.784016604025296,
+        "roc_auc": 0.8734843881984083
+    }
+}
