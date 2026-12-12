@@ -35,3 +35,6 @@ results/logs/*
 # System
 .DS_Store
 Thumbs.db
+
+# Private PUF seed manifests (never publish)
+data/private/*
