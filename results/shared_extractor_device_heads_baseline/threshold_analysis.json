@@ -1,0 +1,24 @@
+{
+    "experiment": "D2 decision threshold sensitivity",
+    "threshold_selection": "Maximum validation balanced accuracy",
+    "validation_best_threshold": 0.5361809730529785,
+    "validation_best_balanced_accuracy": 0.9543086219796406,
+    "test_default_threshold": {
+        "threshold": 0.5,
+        "accuracy": 0.9538133333333333,
+        "balanced_accuracy": 0.953868825264476,
+        "sensitivity": 0.9564506458821606,
+        "specificity": 0.9512870046467916,
+        "roc_auc": 0.9931803532173816,
+        "log_loss": 0.10620115981605956
+    },
+    "test_validation_optimized_threshold": {
+        "threshold": 0.5361809730529785,
+        "accuracy": 0.9535466666666667,
+        "balanced_accuracy": 0.9535057007142324,
+        "sensitivity": 0.9515997165749169,
+        "specificity": 0.9554116848535478,
+        "roc_auc": 0.9931803532173816,
+        "log_loss": 0.10620115981605956
+    }
+}
