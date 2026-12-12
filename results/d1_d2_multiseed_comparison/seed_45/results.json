@@ -1,0 +1,731 @@
+{
+    "seed": 45,
+    "D1": {
+        "best_validation_loss": 0.13035051253636679,
+        "epochs_trained": 146,
+        "training_time_seconds": 335.1241674423218,
+        "pooled_test_metrics": {
+            "loss": 0.13178722960631054,
+            "accuracy": 0.9802933333333333,
+            "balanced_accuracy": 0.9802813582652146,
+            "roc_auc": 0.9988081790223554,
+            "log_loss": 0.1317872290912413
+        },
+        "per_device_metrics": [
+            {
+                "device_id": 0,
+                "accuracy": 0.9826666666666667,
+                "balanced_accuracy": 0.9827169274537696,
+                "roc_auc": 0.9993456614509246,
+                "log_loss": 0.12180644429116347
+            },
+            {
+                "device_id": 1,
+                "accuracy": 0.9866666666666667,
+                "balanced_accuracy": 0.9865355891308094,
+                "roc_auc": 0.9993608892974091,
+                "log_loss": 0.12494290136090587
+            },
+            {
+                "device_id": 2,
+                "accuracy": 0.9946666666666667,
+                "balanced_accuracy": 0.9946595175787917,
+                "roc_auc": 0.9997297758561838,
+                "log_loss": 0.13474136600853148
+            },
+            {
+                "device_id": 3,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9856103136937145,
+                "roc_auc": 0.99933441370529,
+                "log_loss": 0.1251044341861722
+            },
+            {
+                "device_id": 4,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9852488687782806,
+                "roc_auc": 0.9994135746606334,
+                "log_loss": 0.1297005235200849
+            },
+            {
+                "device_id": 5,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.9765221878224974,
+                "roc_auc": 0.9988318426785918,
+                "log_loss": 0.13595913216383407
+            },
+            {
+                "device_id": 6,
+                "accuracy": 0.9746666666666667,
+                "balanced_accuracy": 0.975240370857895,
+                "roc_auc": 0.9982616036170091,
+                "log_loss": 0.13452161176917599
+            },
+            {
+                "device_id": 7,
+                "accuracy": 0.988,
+                "balanced_accuracy": 0.9874209694415174,
+                "roc_auc": 0.9993633649455568,
+                "log_loss": 0.12468317611617465
+            },
+            {
+                "device_id": 8,
+                "accuracy": 0.9746666666666667,
+                "balanced_accuracy": 0.9745125675358234,
+                "roc_auc": 0.9975512702785431,
+                "log_loss": 0.14554643264125983
+            },
+            {
+                "device_id": 9,
+                "accuracy": 0.984,
+                "balanced_accuracy": 0.9837273367928758,
+                "roc_auc": 0.9992525679629274,
+                "log_loss": 0.1349597712690878
+            },
+            {
+                "device_id": 10,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9853219968977998,
+                "roc_auc": 0.9994111564313207,
+                "log_loss": 0.12381148419000688
+            },
+            {
+                "device_id": 11,
+                "accuracy": 0.972,
+                "balanced_accuracy": 0.9623233908948194,
+                "roc_auc": 0.9973783359497645,
+                "log_loss": 0.12949027687122092
+            },
+            {
+                "device_id": 12,
+                "accuracy": 0.9826666666666667,
+                "balanced_accuracy": 0.9825906496800599,
+                "roc_auc": 0.9988902980342422,
+                "log_loss": 0.1329456596187898
+            },
+            {
+                "device_id": 13,
+                "accuracy": 0.988,
+                "balanced_accuracy": 0.9881853897397939,
+                "roc_auc": 0.9995516141889198,
+                "log_loss": 0.13085784982989587
+            },
+            {
+                "device_id": 14,
+                "accuracy": 0.968,
+                "balanced_accuracy": 0.967923186344239,
+                "roc_auc": 0.9982645803698436,
+                "log_loss": 0.13086995625389955
+            },
+            {
+                "device_id": 15,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.97588407205482,
+                "roc_auc": 0.9978277801199009,
+                "log_loss": 0.13657339643890978
+            },
+            {
+                "device_id": 16,
+                "accuracy": 0.98,
+                "balanced_accuracy": 0.9794891640866874,
+                "roc_auc": 0.9986168443985781,
+                "log_loss": 0.1360110130595164
+            },
+            {
+                "device_id": 17,
+                "accuracy": 0.98,
+                "balanced_accuracy": 0.9798924180327868,
+                "roc_auc": 0.9987263775045537,
+                "log_loss": 0.13713290281678897
+            },
+            {
+                "device_id": 18,
+                "accuracy": 0.9706666666666667,
+                "balanced_accuracy": 0.9692640692640693,
+                "roc_auc": 0.9986652236652237,
+                "log_loss": 0.1365690578164858
+            },
+            {
+                "device_id": 19,
+                "accuracy": 0.9746666666666667,
+                "balanced_accuracy": 0.974701502620519,
+                "roc_auc": 0.9987626314704062,
+                "log_loss": 0.12759701167586518
+            },
+            {
+                "device_id": 20,
+                "accuracy": 0.9826666666666667,
+                "balanced_accuracy": 0.9826220227723688,
+                "roc_auc": 0.9991394576449587,
+                "log_loss": 0.12757798664479647
+            },
+            {
+                "device_id": 21,
+                "accuracy": 0.9773333333333334,
+                "balanced_accuracy": 0.977329830973047,
+                "roc_auc": 0.9988079602558246,
+                "log_loss": 0.12272116427285325
+            },
+            {
+                "device_id": 22,
+                "accuracy": 0.9906666666666667,
+                "balanced_accuracy": 0.9907381060778511,
+                "roc_auc": 0.9994735943546551,
+                "log_loss": 0.1212274249980589
+            },
+            {
+                "device_id": 23,
+                "accuracy": 0.9813333333333333,
+                "balanced_accuracy": 0.9821796101927063,
+                "roc_auc": 0.9990844435980634,
+                "log_loss": 0.12478182901889663
+            },
+            {
+                "device_id": 24,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9853400274496698,
+                "roc_auc": 0.9984924015616444,
+                "log_loss": 0.1325425415030911
+            },
+            {
+                "device_id": 25,
+                "accuracy": 0.972,
+                "balanced_accuracy": 0.9714061902114663,
+                "roc_auc": 0.9984188753077418,
+                "log_loss": 0.12397665441798945
+            },
+            {
+                "device_id": 26,
+                "accuracy": 0.984,
+                "balanced_accuracy": 0.9836863131792838,
+                "roc_auc": 0.9991154356479434,
+                "log_loss": 0.13871521362674044
+            },
+            {
+                "device_id": 27,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.9753863032435937,
+                "roc_auc": 0.9989313879845265,
+                "log_loss": 0.13688963020455885
+            },
+            {
+                "device_id": 28,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.9759601706970129,
+                "roc_auc": 0.9983854907539118,
+                "log_loss": 0.13813421063041703
+            },
+            {
+                "device_id": 29,
+                "accuracy": 0.984,
+                "balanced_accuracy": 0.9844197849959209,
+                "roc_auc": 0.9991191908107055,
+                "log_loss": 0.1322424363118462
+            },
+            {
+                "device_id": 30,
+                "accuracy": 0.9826666666666667,
+                "balanced_accuracy": 0.978126792885829,
+                "roc_auc": 0.998661311914324,
+                "log_loss": 0.12217375467467294
+            },
+            {
+                "device_id": 31,
+                "accuracy": 0.9733333333333334,
+                "balanced_accuracy": 0.971649613892693,
+                "roc_auc": 0.9986592002523859,
+                "log_loss": 0.1400604648752609
+            },
+            {
+                "device_id": 32,
+                "accuracy": 0.9893333333333333,
+                "balanced_accuracy": 0.9876707482156042,
+                "roc_auc": 0.9992923947821807,
+                "log_loss": 0.12176657236690522
+            },
+            {
+                "device_id": 33,
+                "accuracy": 0.9706666666666667,
+                "balanced_accuracy": 0.9699359714345124,
+                "roc_auc": 0.998250507281188,
+                "log_loss": 0.13237165997800515
+            },
+            {
+                "device_id": 34,
+                "accuracy": 0.984,
+                "balanced_accuracy": 0.9840106936247297,
+                "roc_auc": 0.9991015602173786,
+                "log_loss": 0.13993328253038212
+            },
+            {
+                "device_id": 35,
+                "accuracy": 0.9813333333333333,
+                "balanced_accuracy": 0.9812110044749255,
+                "roc_auc": 0.9989684194050981,
+                "log_loss": 0.13874765434243258
+            },
+            {
+                "device_id": 36,
+                "accuracy": 0.968,
+                "balanced_accuracy": 0.9678158628935831,
+                "roc_auc": 0.9969253544383078,
+                "log_loss": 0.1417781126943923
+            },
+            {
+                "device_id": 37,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.9754572118702554,
+                "roc_auc": 0.998389694041868,
+                "log_loss": 0.1322036662924313
+            },
+            {
+                "device_id": 38,
+                "accuracy": 0.9906666666666667,
+                "balanced_accuracy": 0.9907139643981749,
+                "roc_auc": 0.9996215610250698,
+                "log_loss": 0.1275835451700948
+            },
+            {
+                "device_id": 39,
+                "accuracy": 0.9746666666666667,
+                "balanced_accuracy": 0.9727783631893221,
+                "roc_auc": 0.9978705655075518,
+                "log_loss": 0.13757309059367495
+            },
+            {
+                "device_id": 40,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9856097578715388,
+                "roc_auc": 0.9994399551964157,
+                "log_loss": 0.12795544778138004
+            },
+            {
+                "device_id": 41,
+                "accuracy": 0.9773333333333334,
+                "balanced_accuracy": 0.9777917640712102,
+                "roc_auc": 0.9988131631001619,
+                "log_loss": 0.13881050024964672
+            },
+            {
+                "device_id": 42,
+                "accuracy": 0.98,
+                "balanced_accuracy": 0.9790203247351451,
+                "roc_auc": 0.9990211883924458,
+                "log_loss": 0.12535516067215263
+            },
+            {
+                "device_id": 43,
+                "accuracy": 0.984,
+                "balanced_accuracy": 0.9837782794152206,
+                "roc_auc": 0.9992807753384272,
+                "log_loss": 0.12778489892639738
+            },
+            {
+                "device_id": 44,
+                "accuracy": 0.98,
+                "balanced_accuracy": 0.978437105455512,
+                "roc_auc": 0.9985897918650926,
+                "log_loss": 0.13476112680415764
+            },
+            {
+                "device_id": 45,
+                "accuracy": 0.98,
+                "balanced_accuracy": 0.9783424881668907,
+                "roc_auc": 0.9992184304330042,
+                "log_loss": 0.13557391523675388
+            },
+            {
+                "device_id": 46,
+                "accuracy": 0.9853333333333333,
+                "balanced_accuracy": 0.9850128376828537,
+                "roc_auc": 0.9989049123559922,
+                "log_loss": 0.14099843362347672
+            },
+            {
+                "device_id": 47,
+                "accuracy": 0.9786666666666667,
+                "balanced_accuracy": 0.9781530365769496,
+                "roc_auc": 0.99880664826317,
+                "log_loss": 0.13249930937040486
+            },
+            {
+                "device_id": 48,
+                "accuracy": 0.976,
+                "balanced_accuracy": 0.9753396972824218,
+                "roc_auc": 0.9984735122119023,
+                "log_loss": 0.13658510698542983
+            },
+            {
+                "device_id": 49,
+                "accuracy": 0.9786666666666667,
+                "balanced_accuracy": 0.9785383162593716,
+                "roc_auc": 0.9985906827676987,
+                "log_loss": 0.12221225775144054
+            }
+        ]
+    },
+    "D2": {
+        "best_validation_loss": 0.10437911666154862,
+        "epochs_trained": 81,
+        "training_time_seconds": 196.31389713287354,
+        "pooled_test_metrics": {
+            "loss": 0.10631351991097132,
+            "accuracy": 0.9527466666666666,
+            "balanced_accuracy": 0.9527810224727574,
+            "roc_auc": 0.9931152778215986,
+            "log_loss": 0.10631354664547352
+        },
+        "per_device_metrics": [
+            {
+                "device_id": 0,
+                "accuracy": 0.9586666666666667,
+                "balanced_accuracy": 0.9584992887624466,
+                "roc_auc": 0.9950213371266002,
+                "log_loss": 0.09470997420754988
+            },
+            {
+                "device_id": 1,
+                "accuracy": 0.9653333333333334,
+                "balanced_accuracy": 0.9649925317401046,
+                "roc_auc": 0.9943988050784167,
+                "log_loss": 0.09399815469288336
+            },
+            {
+                "device_id": 2,
+                "accuracy": 0.9573333333333334,
+                "balanced_accuracy": 0.9572832517920127,
+                "roc_auc": 0.9958186369325294,
+                "log_loss": 0.09548111014880499
+            },
+            {
+                "device_id": 3,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.9596596828336613,
+                "roc_auc": 0.9958834934598912,
+                "log_loss": 0.08477636873374983
+            },
+            {
+                "device_id": 4,
+                "accuracy": 0.94,
+                "balanced_accuracy": 0.9466968325791856,
+                "roc_auc": 0.9944615384615385,
+                "log_loss": 0.14464616050029214
+            },
+            {
+                "device_id": 5,
+                "accuracy": 0.9586666666666667,
+                "balanced_accuracy": 0.9582258341933265,
+                "roc_auc": 0.9927258915262012,
+                "log_loss": 0.10867972754695399
+            },
+            {
+                "device_id": 6,
+                "accuracy": 0.9546666666666667,
+                "balanced_accuracy": 0.9546013849939907,
+                "roc_auc": 0.9941695759171294,
+                "log_loss": 0.09703034645589516
+            },
+            {
+                "device_id": 7,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.9602212855637513,
+                "roc_auc": 0.9942263786441868,
+                "log_loss": 0.09936583238635348
+            },
+            {
+                "device_id": 8,
+                "accuracy": 0.944,
+                "balanced_accuracy": 0.943173809981421,
+                "roc_auc": 0.9930666780561073,
+                "log_loss": 0.11567541841332009
+            },
+            {
+                "device_id": 9,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9515236935955752,
+                "roc_auc": 0.9939351228991822,
+                "log_loss": 0.10188500364229668
+            },
+            {
+                "device_id": 10,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.956418394898604,
+                "roc_auc": 0.995174355144482,
+                "log_loss": 0.10485026898681042
+            },
+            {
+                "device_id": 11,
+                "accuracy": 0.9533333333333334,
+                "balanced_accuracy": 0.9453296703296703,
+                "roc_auc": 0.9921350078492935,
+                "log_loss": 0.11047755075634756
+            },
+            {
+                "device_id": 12,
+                "accuracy": 0.948,
+                "balanced_accuracy": 0.9440537268691993,
+                "roc_auc": 0.9928301723640975,
+                "log_loss": 0.11649316585276605
+            },
+            {
+                "device_id": 13,
+                "accuracy": 0.9613333333333334,
+                "balanced_accuracy": 0.9615740477139441,
+                "roc_auc": 0.995224335250242,
+                "log_loss": 0.09176727664746083
+            },
+            {
+                "device_id": 14,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.9597795163584637,
+                "roc_auc": 0.995647226173542,
+                "log_loss": 0.09064887337563667
+            },
+            {
+                "device_id": 15,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9539975276707944,
+                "roc_auc": 0.9945051411585649,
+                "log_loss": 0.11257954479464082
+            },
+            {
+                "device_id": 16,
+                "accuracy": 0.9546666666666667,
+                "balanced_accuracy": 0.9554953560371517,
+                "roc_auc": 0.9924105607155143,
+                "log_loss": 0.1123919508362186
+            },
+            {
+                "device_id": 17,
+                "accuracy": 0.9373333333333334,
+                "balanced_accuracy": 0.9364967554644809,
+                "roc_auc": 0.9922799977231329,
+                "log_loss": 0.1311431027235362
+            },
+            {
+                "device_id": 18,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.9603896103896103,
+                "roc_auc": 0.9938528138528138,
+                "log_loss": 0.09995977447065059
+            },
+            {
+                "device_id": 19,
+                "accuracy": 0.956,
+                "balanced_accuracy": 0.9560627502293398,
+                "roc_auc": 0.9954203141778255,
+                "log_loss": 0.0892748951335326
+            },
+            {
+                "device_id": 20,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9519660903640592,
+                "roc_auc": 0.9935850478987831,
+                "log_loss": 0.10114056666372884
+            },
+            {
+                "device_id": 21,
+                "accuracy": 0.948,
+                "balanced_accuracy": 0.9472290429419827,
+                "roc_auc": 0.9941040429419827,
+                "log_loss": 0.09999263318441193
+            },
+            {
+                "device_id": 22,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.951784088322331,
+                "roc_auc": 0.9939961302071477,
+                "log_loss": 0.09980992724347433
+            },
+            {
+                "device_id": 23,
+                "accuracy": 0.956,
+                "balanced_accuracy": 0.9563206351764094,
+                "roc_auc": 0.9943455236616396,
+                "log_loss": 0.09652714413549343
+            },
+            {
+                "device_id": 24,
+                "accuracy": 0.96,
+                "balanced_accuracy": 0.959956194309527,
+                "roc_auc": 0.9941687230214549,
+                "log_loss": 0.10007653832133337
+            },
+            {
+                "device_id": 25,
+                "accuracy": 0.944,
+                "balanced_accuracy": 0.9451371391028742,
+                "roc_auc": 0.9939787306240027,
+                "log_loss": 0.09911465209240805
+            },
+            {
+                "device_id": 26,
+                "accuracy": 0.936,
+                "balanced_accuracy": 0.9373844447183532,
+                "roc_auc": 0.9910673501497235,
+                "log_loss": 0.12904407733033274
+            },
+            {
+                "device_id": 27,
+                "accuracy": 0.9573333333333334,
+                "balanced_accuracy": 0.9578254457893125,
+                "roc_auc": 0.9937949262301505,
+                "log_loss": 0.10261798777539648
+            },
+            {
+                "device_id": 28,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9524537695590327,
+                "roc_auc": 0.9940967283072546,
+                "log_loss": 0.11994489622098999
+            },
+            {
+                "device_id": 29,
+                "accuracy": 0.9493333333333334,
+                "balanced_accuracy": 0.9492235161614047,
+                "roc_auc": 0.9920943765387087,
+                "log_loss": 0.11273287842277671
+            },
+            {
+                "device_id": 30,
+                "accuracy": 0.9533333333333334,
+                "balanced_accuracy": 0.9501577739529546,
+                "roc_auc": 0.9937527889335118,
+                "log_loss": 0.09492332134913144
+            },
+            {
+                "device_id": 31,
+                "accuracy": 0.9653333333333334,
+                "balanced_accuracy": 0.9665086865181509,
+                "roc_auc": 0.9956406083072225,
+                "log_loss": 0.09008399121049987
+            },
+            {
+                "device_id": 32,
+                "accuracy": 0.964,
+                "balanced_accuracy": 0.9567053285749446,
+                "roc_auc": 0.9955620846665026,
+                "log_loss": 0.08522211570627342
+            },
+            {
+                "device_id": 33,
+                "accuracy": 0.9546666666666667,
+                "balanced_accuracy": 0.9542909176949717,
+                "roc_auc": 0.9937548845980111,
+                "log_loss": 0.10200954643194496
+            },
+            {
+                "device_id": 34,
+                "accuracy": 0.9506666666666667,
+                "balanced_accuracy": 0.9540042657628703,
+                "roc_auc": 0.9938131829603226,
+                "log_loss": 0.11116791868054622
+            },
+            {
+                "device_id": 35,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9519781447200859,
+                "roc_auc": 0.993276940260812,
+                "log_loss": 0.10537652518664074
+            },
+            {
+                "device_id": 36,
+                "accuracy": 0.9533333333333334,
+                "balanced_accuracy": 0.9530191311279395,
+                "roc_auc": 0.992989523429938,
+                "log_loss": 0.10916131222469304
+            },
+            {
+                "device_id": 37,
+                "accuracy": 0.952,
+                "balanced_accuracy": 0.9517555210489993,
+                "roc_auc": 0.9918334483551876,
+                "log_loss": 0.11542138734065022
+            },
+            {
+                "device_id": 38,
+                "accuracy": 0.9453333333333334,
+                "balanced_accuracy": 0.947250605145342,
+                "roc_auc": 0.994323415376047,
+                "log_loss": 0.109094837163706
+            },
+            {
+                "device_id": 39,
+                "accuracy": 0.9546666666666667,
+                "balanced_accuracy": 0.9538110291534949,
+                "roc_auc": 0.9949727783631893,
+                "log_loss": 0.09379189260547859
+            },
+            {
+                "device_id": 40,
+                "accuracy": 0.964,
+                "balanced_accuracy": 0.9646044410825594,
+                "roc_auc": 0.9945013782920815,
+                "log_loss": 0.09596753442279225
+            },
+            {
+                "device_id": 41,
+                "accuracy": 0.916,
+                "balanced_accuracy": 0.9223700773242223,
+                "roc_auc": 0.9928430138464305,
+                "log_loss": 0.1693677505188506
+            },
+            {
+                "device_id": 42,
+                "accuracy": 0.9613333333333334,
+                "balanced_accuracy": 0.9610130700138185,
+                "roc_auc": 0.9938824274527867,
+                "log_loss": 0.10086379999343323
+            },
+            {
+                "device_id": 43,
+                "accuracy": 0.9533333333333334,
+                "balanced_accuracy": 0.9533180468421765,
+                "roc_auc": 0.9942034764898988,
+                "log_loss": 0.09922765385322947
+            },
+            {
+                "device_id": 44,
+                "accuracy": 0.9666666666666667,
+                "balanced_accuracy": 0.9693778102642479,
+                "roc_auc": 0.9947578650482498,
+                "log_loss": 0.10039083669546221
+            },
+            {
+                "device_id": 45,
+                "accuracy": 0.9506666666666667,
+                "balanced_accuracy": 0.9508852918833635,
+                "roc_auc": 0.9932653538245778,
+                "log_loss": 0.10303993720539281
+            },
+            {
+                "device_id": 46,
+                "accuracy": 0.944,
+                "balanced_accuracy": 0.9433736098676275,
+                "roc_auc": 0.9912688958112899,
+                "log_loss": 0.11778663082883219
+            },
+            {
+                "device_id": 47,
+                "accuracy": 0.944,
+                "balanced_accuracy": 0.9411447550034506,
+                "roc_auc": 0.9909779733149298,
+                "log_loss": 0.12778057433140974
+            },
+            {
+                "device_id": 48,
+                "accuracy": 0.9533333333333334,
+                "balanced_accuracy": 0.9521413828689371,
+                "roc_auc": 0.9927258915262012,
+                "log_loss": 0.11048534254949781
+            },
+            {
+                "device_id": 49,
+                "accuracy": 0.9386666666666666,
+                "balanced_accuracy": 0.93477078921765,
+                "roc_auc": 0.9954858925198877,
+                "log_loss": 0.11767862227916528
+            }
+        ]
+    }
+}
